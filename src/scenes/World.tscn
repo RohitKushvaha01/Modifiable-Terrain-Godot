@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://5dn2lejttjg"]
+
+[ext_resource type="Script" uid="uid://be754g6x7r2a4" path="res://scripts/World.gd" id="1_world"]
+[ext_resource type="PackedScene" uid="uid://cmj1bv23xho0h" path="res://scenes/Player.tscn" id="2_player"]
+
+[node name="World" type="Node2D" unique_id=1202283004]
+script = ExtResource("1_world")
+
+[node name="Chunks" type="Node" parent="." unique_id=1079767572]
+
+[node name="Player" parent="." unique_id=906426381 instance=ExtResource("2_player")]
